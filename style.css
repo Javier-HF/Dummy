@@ -1,0 +1,140 @@
+/* shop.css - ShopMaster específico */
+.shop-container { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+
+.admin-header, .public-header {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    padding: 2rem;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+    border-bottom: 4px solid #dc143c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.view-public-btn, .admin-link {
+    background: #dc143c;
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+/* Filtros Admin */
+.admin-filters {
+    background: #dc143c;
+    padding: 1.5rem;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.admin-filters input, .admin-filters select, .admin-filters button {
+    padding: 1rem;
+    border: none;
+    border-radius: 8px;
+    background: white;
+}
+
+/* Tabla Admin */
+.products-table-container { background: #dc143c; padding: 2rem; border-radius: 16px; margin-bottom: 2rem; }
+.admin-table { width: 100%; background: black; border-radius: 12px; overflow: hidden; }
+.admin-table th { background: #dc143c; color: white; padding: 1rem; }
+.admin-table td { padding: 1rem; border-bottom: 1px solid #eee; }
+.admin-table tr:hover { background: rgba(220,20,60,0.1); }
+
+/* Grid Público */
+.public-products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.product-card {
+    background: #dc143c;
+    padding: 1.5rem;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.product-card img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.product-price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    margin: 0.5rem 0;
+}
+
+.product-category {
+    background: rgba(255,255,255,0.2);
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* Paginación */
+.admin-pagination, .public-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.shop-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: #2c3e50;
+    padding: 2rem;
+    border-radius: 16px;
+    border: 2px solid #dc143c;
+    max-width: 400px;
+    width: 90%;
+}
+
+.modal-close { 
+    position: absolute; 
+    top: 1rem; 
+    right: 1.5rem; 
+    font-size: 2rem; 
+    cursor: pointer; 
+    color: #dc143c; 
+}
+
+/* Botones */
+.shop.css button {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+@media (max-width: 768px) {
+    .admin-header, .public-header { flex-direction: column; gap: 1rem; text-align: center; }
+    .admin-filters { flex-direction: column; align-items: stretch; }
+    .public-products-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+}

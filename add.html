@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopMaster - Admin Dashboard</title>
+    <link rel="stylesheet" href="styleDef.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="add.js" defer></script>
+</head>
+<body>
+    <div class="shop-container">
+        <header class="admin-header">
+            <h1>Panel Admin</h1>
+            <a href="index.html" class="view-public-btn">Vista Pública</a>
+        </header>
+
+        <section class="admin-filters">
+            <input type="text" id="adminSearch" placeholder="🔍 Buscar productos">
+            <select id="adminCategory">
+                <option value="">Todas categorías</option>
+            </select>
+            <button id="newProductBtn">➕ Nuevo Producto</button>
+        </section>
+
+        <section class="products-table-container">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>ID</th><th>Img</th><th>Título</th><th>Precio</th><th>Categoría</th><th>Stock</th><th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="adminProductsBody">Cargando...</tbody>
+            </table>
+        </section>
+
+        <section class="admin-pagination">
+            <button id="adminPrev">◀️ Anterior</button>
+            <span id="adminPageInfo">Página 1</span>
+            <button id="adminNext">Siguiente ▶️</button>
+        </section>
+
+        <!-- Modal Editar -->
+        <div id="adminEditModal" class="shop-modal">
+            <div class="modal-content">
+                <span class="modal-close">×</span>
+                <h3>Editar Producto</h3>
+                <input id="editId" type="hidden">
+                <input id="editTitle" placeholder="Título">
+                <input id="editPrice" type="number" placeholder="Precio" step="0.01">
+                <button id="saveProduct">💾 Guardar</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
